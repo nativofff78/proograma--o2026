@@ -78,7 +78,7 @@ h1 {
     overflow: hidden;
 }
 
-.menu .avata {
+.menu .avata  {
     position: static;
     transform: none;
     width: 60px;
@@ -107,4 +107,8 @@ h1 {
     transform: scale(1.2);
     border: 3px solid yellow;
     box-shadow: 0 0 15px yellow;
+}
+.personagem-eu {
+    transform: translateX(-50%) scale(2);
+    transform-origin: bottom center;
 }
